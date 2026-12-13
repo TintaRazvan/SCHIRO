@@ -1,0 +1,128 @@
+
+.weather-card {
+  width: 100%;
+  min-height: 100%;
+  padding: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  background:
+    radial-gradient(
+      circle at 90% 0%,
+      rgba(243, 107, 54, 0.12),
+      transparent 45%
+    ),
+    #0b1916;
+  color: var(--text);
+}
+
+.weather-card-heading {
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+}
+
+.weather-current {
+  margin: 28px 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.weather-current-icon {
+  color: var(--accent);
+}
+
+.weather-current > div:last-child > strong {
+  font-family: var(--font-display);
+  font-size: 48px;
+  line-height: 1;
+}
+
+.weather-current p {
+  margin: 5px 0;
+  color: var(--text);
+  font-size: 12px;
+}
+
+.weather-current span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.weather-extra {
+  padding: 12px 0;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.weather-extra svg {
+  color: var(--accent);
+}
+
+.weather-forecast {
+  margin-top: 5px;
+  border-top: 1px solid var(--border);
+}
+
+.weather-forecast-row {
+  min-height: 48px;
+  display: grid;
+  grid-template-columns: 1fr 30px 1fr;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.weather-forecast-row strong {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.weather-forecast-row svg {
+  color: var(--accent);
+}
+
+.weather-forecast-row span {
+  color: #b6c1ba;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  text-align: right;
+}
+
+.weather-demo-note {
+  margin: 15px 0 0;
+  color: #829188;
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+.weather-unavailable {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 18px;
+}
+
+.weather-unavailable > span {
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 10px;
+}
+
+.weather-unavailable > svg {
+  color: var(--accent);
+}
+
+.weather-unavailable > p {
+  color: var(--muted);
+  font-size: 12px;
+}

@@ -1,0 +1,10 @@
+POST http://localhost:8080/api/resorts
+Content-Type: application/json
+
+{
+  "name": "Transalpina",
+  "county": "Valcea",
+  "latitude": 45.37,
+  "longitude": 23.68,
+  "description": "Statiune de schi din Muntii Parang"
+}

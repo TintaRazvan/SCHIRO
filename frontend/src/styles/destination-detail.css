@@ -1,0 +1,596 @@
+
+.destination-detail {
+  padding: 125px 0 90px;
+  background:
+    radial-gradient(
+      ellipse at 80% 10%,
+      rgba(22, 53, 45, 0.2),
+      transparent 42%
+    ),
+    var(--background);
+}
+
+/* Imaginea principală */
+
+.destination-hero {
+  position: relative;
+  min-height: 470px;
+  margin-top: 30px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  background: #10201b;
+}
+
+.destination-hero-image,
+.destination-hero-placeholder {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.destination-hero-image {
+  object-fit: cover;
+  filter: saturate(0.8);
+}
+
+.destination-hero-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(240, 242, 237, 0.2);
+}
+
+.destination-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(3, 12, 10, 0.82),
+      rgba(3, 12, 10, 0.15)
+    ),
+    linear-gradient(
+      0deg,
+      rgba(3, 12, 10, 0.8),
+      transparent 65%
+    );
+}
+
+.destination-hero-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: 45px;
+}
+
+.destination-hero-eyebrow {
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+}
+
+.destination-hero-content h1 {
+  margin: 20px 0;
+  font-family: var(--font-display);
+  font-size: clamp(65px, 9vw, 115px);
+  font-weight: 700;
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+
+.destination-detail-location {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: rgba(240, 242, 237, 0.85);
+  font-size: 12px;
+}
+
+.destination-detail-location svg {
+  color: var(--accent);
+}
+
+/* Prezentarea stațiunii */
+
+.destination-overview {
+  padding: 85px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  border-bottom: 1px solid var(--border);
+}
+
+.destination-overview h2,
+.resort-section-heading h2,
+.resort-webcam-heading h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(48px, 5vw, 70px);
+  font-weight: 600;
+  line-height: 0.94;
+  text-transform: uppercase;
+}
+
+.destination-overview h2 span,
+.resort-section-heading h2 span,
+.resort-webcam-heading h2 span {
+  display: block;
+  color: #aab8af;
+}
+
+.destination-overview-description {
+  align-self: end;
+}
+
+.destination-overview-description > p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.destination-meta {
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.destination-meta span {
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  color: #b6c1ba;
+  font-family: var(--font-mono);
+  font-size: 9px;
+}
+
+/* Informații despre domeniul schiabil */
+
+.resort-information {
+  padding: 85px 0;
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: 100px;
+}
+
+.resort-section-heading {
+  margin-bottom: 40px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.resort-section-heading > p {
+  max-width: 340px;
+  margin: 0 0 5px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.resort-information-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--border);
+  border-left: 1px solid var(--border);
+}
+
+.resort-information-card {
+  min-width: 0;
+  min-height: 260px;
+  padding: 21px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.012);
+  scroll-margin-top: 100px;
+  transition: background 180ms ease;
+}
+
+.resort-information-card:hover {
+  background: rgba(243, 107, 54, 0.045);
+}
+
+.resort-information-top {
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 9px;
+}
+
+.resort-information-top svg {
+  color: var(--accent);
+}
+
+.resort-information-card h3 {
+  margin: 0 0 9px;
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.resort-information-card > div:nth-child(2) > p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.resort-information-status {
+  margin-top: 25px;
+  padding-top: 13px;
+  border-top: 1px solid var(--border);
+  color: #87958d;
+  font-family: var(--font-mono);
+  font-size: 8px;
+  letter-spacing: 0.03em;
+}
+
+/* Liste cu informații */
+
+.resort-data-list {
+  margin-top: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.resort-data-item {
+  padding-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  border-top: 1px solid var(--border);
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.resort-data-item strong {
+  width: 100%;
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.resort-data-item > span {
+  color: var(--muted);
+}
+
+.resort-data-item .status-open {
+  color: #78c99a;
+}
+
+.resort-data-item .status-closed {
+  color: #ed806f;
+}
+
+.resort-data-item .status-maintenance {
+  color: #e6b66c;
+}
+
+.resort-data-note {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* Webcam */
+
+.resort-webcam {
+  padding: 85px 0 65px;
+}
+
+.resort-webcam-heading {
+  margin-bottom: 35px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.resort-webcam-heading > svg {
+  color: var(--accent);
+}
+
+.resort-webcam-placeholder {
+  min-height: 330px;
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(22, 53, 45, 0.3),
+      transparent 65%
+    ),
+    #091411;
+  text-align: center;
+}
+
+.resort-webcam-placeholder > svg {
+  color: var(--accent);
+}
+
+.resort-webcam-placeholder h3 {
+  margin: 20px 0 8px;
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.resort-webcam-placeholder p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.resort-webcam-placeholder > span {
+  margin-top: 18px;
+  color: #829188;
+  font-family: var(--font-mono);
+  font-size: 8px;
+  letter-spacing: 0.05em;
+}
+
+/* Navigare înapoi */
+
+.destination-back-link {
+  padding-top: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.destination-back-link a,
+.destination-back-link > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.04em;
+}
+
+.destination-back-link a {
+  color: var(--text);
+  transition: color 180ms ease;
+}
+
+.destination-back-link a:hover {
+  color: var(--accent);
+}
+
+.destination-back-link > span {
+  color: #829188;
+}
+
+.destination-back-link > span svg {
+  color: var(--accent);
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+  .resort-information-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .destination-detail {
+    padding-top: 105px;
+  }
+
+  .destination-hero {
+    min-height: 390px;
+  }
+
+  .destination-hero-content {
+    padding: 28px;
+  }
+
+  .destination-overview {
+    padding: 65px 0;
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .resort-information {
+    padding: 65px 0;
+  }
+
+  .resort-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .resort-webcam {
+    padding: 65px 0 45px;
+  }
+
+  .resort-webcam-placeholder {
+    min-height: 280px;
+  }
+}
+
+@media (max-width: 520px) {
+  .destination-hero {
+    min-height: 340px;
+  }
+
+  .destination-hero-content {
+    padding: 22px;
+  }
+
+  .destination-hero-content h1 {
+    font-size: 57px;
+  }
+
+  .destination-hero-eyebrow {
+    font-size: 8px;
+  }
+
+  .destination-overview h2,
+  .resort-section-heading h2,
+  .resort-webcam-heading h2 {
+    font-size: 48px;
+  }
+
+  .resort-information-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .resort-information-card {
+    min-height: auto;
+    padding: 22px;
+  }
+
+  .destination-back-link {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .resort-webcam-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .resort-webcam-card-heading {
+    padding: 14px;
+  }
+}
+
+/* Status necunoscut */
+
+.status-unknown {
+  color: #a4b0a9;
+}
+
+/* Webcam live - stiluri globale, aplicate și pe desktop */
+
+.resort-webcam-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  width: 100%;
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.resort-webcam-card {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  background: #091411;
+  border: 1px solid var(--border);
+}
+
+.resort-webcam-card-heading {
+  min-height: 60px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.resort-webcam-card-heading h3 {
+  margin: 0;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.resort-webcam-card-heading > span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.06em;
+}
+
+.resort-webcam-live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ef6547;
+}
+
+.resort-webcam-frame {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  background: #091411;
+}
+
+.resort-webcam-unavailable {
+  min-height: 300px;
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #091411;
+  text-align: center;
+}
+
+.resort-webcam-unavailable > svg {
+  color: var(--accent);
+}
+
+.resort-webcam-unavailable h3 {
+  margin: 10px 0 0;
+  font-family: var(--font-display);
+  font-size: 24px;
+}
+
+.resort-webcam-unavailable p {
+  max-width: 350px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.resort-webcam-unavailable a {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  .resort-webcam-grid {
+    gap: 18px;
+  }
+
+  .resort-webcam-card-heading {
+    padding: 14px;
+  }
+}
